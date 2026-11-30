@@ -6,7 +6,7 @@ nav: true
 nav_order: 3
 ---
 
-### Working Paper: Public Resource Provision and Affective Polarization
+### Working Paper: Public Resource Provision and Place-Based Affective Polarization
 
 {% include figure.liquid path="assets/img/featured/ssrn-working-paper.png" class="img-fluid z-depth-1 rounded" alt="SSRN working paper" max-width="400px" %}
 

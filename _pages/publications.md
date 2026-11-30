@@ -8,7 +8,7 @@ nav_order: 2
 
 ## Peer-Reviewed Publications
 
-- Borwein, Sophie, Jack Lucas, and **Bradley Wood-MacLean**. 2026. "Place Consciousness and Voting in Canada." _Canadian Journal of Political Science_: 1-14. [Link](https://www.cambridge.org/core/journals/canadian-journal-of-political-science-revue-canadienne-de-science-politique/article/place-consciousness-and-voting-in-canada/D14C4A58ACD7A6BB829EE86DBE9D694B).
+- Borwein, Sophie, Jack Lucas, and **Bradley Wood-MacLean**. 2026. "Place Consciousness and Voting in Canada." _Canadian Journal of Political Science_ 59(4): 852-865. [Link](https://www.cambridge.org/core/journals/canadian-journal-of-political-science-revue-canadienne-de-science-politique/article/place-consciousness-and-voting-in-canada/D14C4A58ACD7A6BB829EE86DBE9D694B).
 
 ## Working Papers
 
